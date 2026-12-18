@@ -4,10 +4,6 @@
 
 <p><i>Run your construction sites from one phone: labour, money, material, tasks and GST bills in one place.</i></p>
 
-<br/>
-
-[Report Bug](https://github.com/MohammadAliUstad/Neev/issues) · [Request Feature](https://github.com/MohammadAliUstad/Neev/issues) · [Download Latest Release](https://github.com/MohammadAliUstad/Neev/releases)
-
 </div>
 
 ---
