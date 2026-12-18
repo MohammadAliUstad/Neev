@@ -2,8 +2,6 @@
 
 <h1>Neev</h1>
 
-<p><i>Run your construction sites from one phone: labour, money, material, tasks and GST bills in one place.</i></p>
-
 </div>
 
 ---
@@ -51,6 +49,8 @@ Neev is made for one person on one phone: no login, no server and no sync. All d
 
 ## Technical Architecture
 
+Neev is a single-module app that keeps everything on the phone, with no server and no account.
+
 ```text
 Language:             Kotlin
 UI Framework:         Jetpack Compose (Material 3)
@@ -64,6 +64,7 @@ Min / Target SDK:     26 (Android 8.0) / 37
 ```
 
 ### Tech Stack
+
 * **Kotlin** - Modern, concise, and safe programming language.
 * **Jetpack Compose** - Declarative UI toolkit for building native Android interfaces.
 * **Material 3** - Latest Material Design system for beautiful, accessible UIs.
@@ -126,7 +127,6 @@ Pull requests are welcome: fork the repo, make your change on a branch, and open
 Neev is free and open source software, licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See [`LICENSE`](LICENSE) for the full text and [`NOTICE.md`](NOTICE.md) for the copyright notice and additional terms.
 
 In short, you may use, study, modify and share the code. If you distribute a modified version, you must release its full source code under the same license and keep the copyright notices.
-
 
 ### Name and branding
 
