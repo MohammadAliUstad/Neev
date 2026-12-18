@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="reports" path="reports/" />
+    <!-- Where the camera app saves a new picture, before it is copied in. -->
+    <cache-path name="camera" path="camera/" />
+</paths>

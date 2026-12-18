@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older. Photos are left out, because past 25 MB nothing is backed up at all. -->
+<full-backup-content>
+    <exclude domain="file" path="photos/" />
+</full-backup-content>

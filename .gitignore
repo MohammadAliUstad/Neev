@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/.idea/
+/.kotlin/
+build
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Working notes, kept local
+NEEV_HANDOFF.md
